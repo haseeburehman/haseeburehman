@@ -21,7 +21,7 @@
 </p>
 
 <p align="center">
-  <img src="./showcase.svg" alt="Project cards" width="100%" />
+  <img src="./showCase.svg" alt="Project cards" width="100%" />
 </p>
 
 **Full-Stack Developer | React.js | Node.js** · Islamabad, Pakistan
