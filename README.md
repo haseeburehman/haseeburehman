@@ -1,16 +1,17 @@
-## Hi there 👋
+# Hi, I'm Haseeb ur Rehman 👋
 
-<!--
-**haseeburehman/haseeburehman** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I'm a developer who builds web applications with JavaScript.
 
-Here are some ideas to get you started:
+## Skills
+- **Languages:** JavaScript, Java, HTML, CSS
+- **Tools:** Node.js, React, Vite, Three.js, Git, Docker
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Featured projects
+- [3D Portfolio](https://github.com/haseeburehman/newrepo): a scroll-driven portfolio built with Three.js
+- [ASVP Agent](https://github.com/haseeburehman/ASVP-Agent): an internal network scanning agent in Node.js (in progress)
+- [Media Platform](https://github.com/haseeburehman/Media-PlatForm): a Node.js backend with user and video models (in progress)
+- [Sports Management System](https://github.com/haseeburehman/Sports_Management_System): a Java desktop application
+
+## Contact
+- LinkedIn: YOUR_LINKEDIN_URL
+- Email: YOUR_EMAIL
