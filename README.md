@@ -6,7 +6,9 @@
 </p>
 
 > 🚀 **I turn ideas into secure, fast web apps.**
+
 > 🔐 From government communication to cybersecurity, I build where trust matters.
+
 > 💡 Have a product in mind? Let's build it.
 
 <p align="center">
